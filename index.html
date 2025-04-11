@@ -4,8 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <link rel="stylesheet" href="style.css">
+    <title>Wallace || Contact Profile</title>
     <!-- google font -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -13,6 +12,124 @@
         href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
         rel="stylesheet">
 </head>
+
+<style>
+    body {
+        margin: auto;
+        margin: 0;
+        padding: 0;
+        box-sizing: 0;
+        font-family: "Lato", Arial, Helvetica, sans-serif;
+    }
+
+    .container {
+        padding: 3% 10%;
+        position: relative;
+    }
+
+    .top-section {
+        display: flex;
+        justify-content: space-between;
+        position: relative;
+    }
+
+    .top-section,
+    .bottom-section {
+        width: 80%;
+        margin: auto;
+    }
+
+    .big-text {
+        margin-top: 20px;
+        display: flex;
+        flex-direction: column;
+        color: #000000;
+    }
+
+    .logo-box {
+        position: absolute;
+        right: 98px;
+    }
+
+    .line {
+        background: linear-gradient(120deg, #16B4DB, #832A88, #EE1F7A);
+        width: 41%;
+        height: .8vh;
+        position: absolute;
+        top: 170px;
+        left: 230px;
+        z-index: -2;
+    }
+
+
+
+    .big-text span:nth-child(1) {
+        font-size: 1.3rem;
+        font-weight: 500;
+    }
+
+    .big-text span:nth-child(2) {
+        font-size: 2.5rem;
+        font-weight: 500;
+    }
+
+    .big-text span:nth-child(3) {
+        font-size: .9rem;
+        font-weight: 400;
+        color: #989898;
+    }
+
+    /* contact section */
+    .contact {
+        width: 60%;
+        display: flex;
+        flex-direction: row;
+        font-size: .6rem;
+        position: absolute;
+        top: 190px;
+        font-weight: 600;
+        margin: auto;
+    }
+
+    .contact-text {
+        display: flex;
+        flex-direction: row;
+        word-spacing: 2px;
+        position: relative;
+    }
+
+    .contact-text.first {
+        width: 300px;
+
+    }
+
+    .contact-text.second {
+        width: 180px;
+        right: 50px;
+    }
+
+    .contact-text.third {
+        right: 90px;
+        font-size: .7rem;
+    }
+
+
+
+    .contact-text p {
+        line-height: .3;
+    }
+
+    .contact .address-symbol {
+        width: 20%;
+    }
+
+    .contact .address-symbol img {
+        width: 65%;
+        height: auto;
+        margin-top: 10px;
+        padding-right: 20px;
+    }
+</style>
 
 <body>
     <div class="container">
