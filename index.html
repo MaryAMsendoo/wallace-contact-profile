@@ -3,8 +3,8 @@
 
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Wallace || Contact Profile</title>
+    <!-- <meta name="viewport" content="width=device-width, initial-scale=1.0"> -->
+    <title>Contact Profile</title>
     <!-- google font -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -136,13 +136,13 @@
         <div class="top-section">
 
             <div class="big-text">
-                <span>Aboiyar Myem</span>
-                <span> WALLACE</span>
-                <span>Lead, IT & Media</span>
+                <span>{{ custom.lastname }}</span>
+                <span> {{ custom.firstname }}</span>
+                <span>{{custom.designation}} {{custom.dept}}</span>
             </div>
 
             <div class="logo-box">
-                <img src="logo2.png" alt="logo" style="width: 190px; height: auto;">
+                <img src="https://pub-8826f2c2ecdd4f9490e27673cc61607b.r2.dev/logo2.png" alt="logo" style="width: 190px; height: auto;">
 
             </div>
         </div>
@@ -153,21 +153,20 @@
             <div class="contact">
                 <div class="contact-text first">
                     <div class="address-symbol">
-                        <img src="mdi_address-marker-outline.png" alt="address" style="width: 45%;">
+                        <img src="https://pub-8826f2c2ecdd4f9490e27673cc61607b.r2.dev/mdi_address-marker-outline.png" alt="address" style="width: 45%;">
                     </div>
                     <div style="position: absolute; left: 40px;">
-                        <p>SEVEN HILLS COMPLEX,</p>
-                        <p class="">NO. 90 GEORGE AKUME WAY, MAKURDI,</p>
-                        <p>BENUE STATE</p>
+                        <p class="">{{ Location Address }}</p>
+                        <p>{{ Location Name }}</p>
                     </div>
                 </div>
 
                 <div class="contact-text second">
                     <div class="address-symbol">
-                        <img src="mdi_deskphone.png" alt="phone number">
+                        <img src="https://pub-8826f2c2ecdd4f9490e27673cc61607b.r2.dev/mdi_deskphone.png" alt="phone number">
                     </div>
                     <div>
-                        <p>0700-00-42632742</p>
+                        <p>{{ Mobile }}</p>
                         <p>0700-00-GANDARIA</p>
                         <p>0700-00-42632742</p>
                     </div>
@@ -175,11 +174,11 @@
 
                 <div class="contact-text third">
                     <div class="address-symbol">
-                        <img src="streamline_web.png" alt="website url" style="margin-top: 7px;">
+                        <img src="https://pub-8826f2c2ecdd4f9490e27673cc61607b.r2.dev/streamline_web.png" alt="website url" style="margin-top: 7px;">
                     </div>
                     <div>
-                        <p>www.gandaria.net</p>
-                        <p>www.gandaria.biz</p>
+                        <p>gandaria.net</p>
+                        <p>gandaria.biz</p>
                     </div>
                 </div>
             </div>
